@@ -1,0 +1,16 @@
+{
+  "name": "road-guardian",
+  "version": "1.0.0",
+  "description": "Road Guardian AI - Intelligent Road Safety and Emergency Assistance Agent",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:frontend",
+    "start:backend": "node backend/src/server.js",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "keywords": ["ai", "road-safety", "emergency-response", "iot", "react", "express"],
+  "author": "Road Guardian AI Team",
+  "license": "MIT"
+}
